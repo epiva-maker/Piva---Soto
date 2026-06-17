@@ -1,158 +1,163 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=s, initial-scale=1.0">
-    <title>Inicio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo premium de arreglos florales de Capítulo Estudio Floral.">
+    <title>Productos | Capítulo Estudio Floral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <table style="width: 100vw;">
-            <tr>
-                <td style="width: 10%;">
-                    <img src="assets/logo capitulo.jpg" alt="Logo de Capitulo" width="50px">
-                </td>
-                <td style="width: 90%;display: flex;align-items: center;text-align: left; justify-content: flex-end; align-content: center;">
-                    <nav>
-                        <a href="./index.html">Inicio</a>
-                        <a href="./about.html">Nuestros productos</a>
-                        <a href="./contact.html">Contacto</a>
-                    </nav>
-                </td>
-            </tr>
-        </table>
-        <hr>
+    <header class="site-header" data-header>
+        <a class="brand" href="index.html" aria-label="Capítulo inicio">
+            <img src="assets/logo capitulo.jpg" alt="Logo de Capítulo">
+            <span>Capítulo</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a class="active" href="about.html">Productos</a>
+            <a href="contact.html">Contacto</a>
+        </nav>
     </header>
+
     <main>
-        <hr>
-        <center>
-            <h1>¡Los más vendidos!</h1>
-        </center>
-         <hr>
-        <section>
-            <center>
-                 <h2>Arreglo Floral 1: Flores Exoticas</h2>
-                <img src="assets/flores exoticas.png" alt="flores exoticas" width="300px">
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta earum atque dolorem tempore voluptatum, similique consequatur vel ab blanditiis ipsum repellat. Unde iure facere quos vero est asperiores, sapiente excepturi!</p>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis, recusandae cumque inventore enim, rem eveniet aliquid soluta reprehenderit amet vel dolores natus sed! Commodi consequuntur numquam reiciendis officia deleniti veniam. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Soluta eligendi eaque ratione, delectus, iste deleniti molestiae omnis dolores totam, eos obcaecati? Quia saepe, deserunt qui eos similique fugit temporibus. Dolores!</p>
-            </center>
+        <section class="page-hero section-pad">
+            <div class="container narrow reveal">
+                <p class="eyebrow">Catálogo</p>
+                <h1>Flores para escenas que merecen permanecer.</h1>
+                <p>Una selección de arreglos florales y propuestas especiales diseñadas con sensibilidad artesanal, equilibrio visual y una paleta serena.</p>
+            </div>
         </section>
-        <hr>
-        <section>
-            <center>
-                <h2>Arreglo Floral 2: La Cena</h2>
-                <img src="assets/la cena.png" alt="flores en mesa" width="300px">
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci omnis maiores, iure, perspiciatis sunt fugit dolorem tenetur in quibusdam accusamus enim tempora, doloribus doloremque consequuntur vero ducimus eaque officia nostrum! Lorem ipsum dolor sit amet consectetur adipisicing elit. In dolore eius ab vero odio consequatur, nemo fugit amet laboriosam voluptates voluptate aspernatur quae dignissimos error, mollitia, ipsam beatae illo numquam. Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi magnam dolor reprehenderit suscipit qui non quis iusto dolore totam, id neque at, necessitatibus eveniet quas nesciunt alias! Sunt, possimus et?</p>
-            </center>
+
+        <section class="catalog section-pad">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Los más vendidos</p>
+                    <h2>Colecciones principales</h2>
+                </div>
+                <div class="product-grid">
+                    <article class="product-card reveal">
+                        <div class="product-image">
+                            <img src="assets/flores exoticas.png" alt="Arreglo floral con flores exóticas">
+                        </div>
+                        <div class="product-content">
+                            <h3>Flores Exóticas</h3>
+                            <p>Una composición expresiva, ideal para espacios que buscan presencia, textura y una nota inesperada.</p>
+                            <a class="text-link" href="contact.html">Consultar</a>
+                        </div>
+                    </article>
+                    <article class="product-card reveal">
+                        <div class="product-image">
+                            <img src="assets/la cena.png" alt="Arreglo floral La Cena sobre una mesa">
+                        </div>
+                        <div class="product-content">
+                            <h3>La Cena</h3>
+                            <p>Diseñado para mesas íntimas y encuentros especiales, con una escala elegante y un gesto cálido.</p>
+                            <a class="text-link" href="contact.html">Consultar</a>
+                        </div>
+                    </article>
+                    <article class="product-card reveal">
+                        <div class="product-image">
+                            <img src="assets/Ramo de flores silvestres.png" alt="Ramo de flores silvestres">
+                        </div>
+                        <div class="product-content">
+                            <h3>Silvestre</h3>
+                            <p>Un ramo de espíritu natural, con movimiento orgánico y una belleza cercana a lo espontáneo.</p>
+                            <a class="text-link" href="contact.html">Consultar</a>
+                        </div>
+                    </article>
+                    <article class="product-card reveal">
+                        <div class="product-image">
+                            <img src="assets/Amor de mañana.png" alt="Arreglo floral Amor de mañana en una sala">
+                        </div>
+                        <div class="product-content">
+                            <h3>Amor de mañana</h3>
+                            <p>Flores suaves para comenzar el día con calma, luz y una sensación de cuidado cotidiano.</p>
+                            <a class="text-link" href="contact.html">Consultar</a>
+                        </div>
+                    </article>
+                    <article class="product-card reveal">
+                        <div class="product-image">
+                            <img src="assets/Rosas light pink.png" alt="Ramo de rosas claras y flores blancas">
+                        </div>
+                        <div class="product-content">
+                            <h3>Amor sereno</h3>
+                            <p>Un arreglo delicado en tonos claros, pensado para expresar ternura con sobriedad.</p>
+                            <a class="text-link" href="contact.html">Consultar</a>
+                        </div>
+                    </article>
+                    <article class="product-card reveal">
+                        <div class="product-image">
+                            <img src="assets/Ramo Invernal.png" alt="Ramo floral invernal">
+                        </div>
+                        <div class="product-content">
+                            <h3>Ramo Invernal</h3>
+                            <p>Una propuesta de temporada con profundidad cromática, volumen y una presencia silenciosa.</p>
+                            <a class="text-link" href="contact.html">Consultar</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
-        <hr>
-        <section>
-            <center>
-                 <h2>Arreglo Floral 3: Silvestre</h2>
-            <img src="./assets/Ramo de flores silvestres.png" alt="flores silvestres" width="300px">
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora sint natus doloribus et eligendi ex repudiandae nulla repellendus aliquid. Voluptate eum ut cumque vitae laboriosam tempora ad. Accusamus, magni exercitationem. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex consectetur eveniet exercitationem voluptates distinctio totam ab impedit, hic vero sint, expedita in assumenda quis corporis esse quidem enim molestiae beatae!</p>
-            </center>
+
+        <section class="offers section-pad">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Ofertas</p>
+                    <h2>Propuestas especiales</h2>
+                </div>
+                <div class="offer-grid">
+                    <article class="offer-card reveal">
+                        <div class="offer-images">
+                            <img src="assets/Ramo Granada.png" alt="Ramo Granada con flores y granadas">
+                            <img src="assets/Ramo Pasión.png" alt="Ramo Pasión con flores rojas">
+                        </div>
+                        <div>
+                            <h3>2x1 en flores monogámicas</h3>
+                            <p>Una dupla de arreglos intensos para regalar, compartir o vestir dos rincones de un mismo espacio.</p>
+                            <a class="btn secondary" href="contact.html">Reservar propuesta</a>
+                        </div>
+                    </article>
+                    <article class="offer-card reveal">
+                        <div class="offer-images">
+                            <img src="assets/Ramo violeta, verde y beige.png" alt="Ramo en tonos violeta, verde y beige">
+                            <img src="assets/Captura de pantalla 2026-06-09 144855.png" alt="Flores violetas en composición compacta">
+                        </div>
+                        <div>
+                            <h3>Lleva 3 y el 4to a 30% de descuento</h3>
+                            <p>Una selección pensada para celebraciones, mesas largas o regalos coordinados con una misma línea visual.</p>
+                            <a class="btn secondary" href="contact.html">Consultar disponibilidad</a>
+                        </div>
+                    </article>
+                    <article class="offer-card reveal">
+                        <div class="offer-images single">
+                            <img src="assets/Flores promo.png" alt="Promoción de flores de Capítulo">
+                        </div>
+                        <div>
+                            <h3>45% en flores invernales</h3>
+                            <p>Composiciones de estación con tonos profundos, texturas densas y una sensibilidad de galería.</p>
+                            <a class="btn secondary" href="contact.html">Ver oferta</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
-        <hr>
-        <section>
-            <center>
-                 <h2>Arreglo Floral 4: Amor de mañana </h2>
-            <img src="assets/Amor de mañana.png" alt="flores en una sala" width="300px">
-            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum dicta ipsam necessitatibus cumque non enim ipsa, autem, pariatur eum exercitationem veniam iure, nihil minus aut nobis ab neque amet inventore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem praesentium provident sint. Natus dolorum illum dolor doloremque amet voluptatem minus tenetur quos. Voluptas fugiat fugit vitae. Repellat fuga neque repudiandae? Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minima provident fugiat voluptatem officiis necessitatibus iusto voluptate voluptatibus, sapiente, fuga maxime dolorum vitae, cumque harum exercitationem quos velit quia ad perspiciatis.</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla provident assumenda earum culpa, omnis blanditiis nisi vitae minima fugit. Quod dolor commodi ea adipisci, veniam ullam repellat illo vitae dignissimos!</p>
-            </center>
-        </section>
-        <hr>
-        <section>
-            <center>
-                <h2>Arreglo Floral 5: Amor sereno</h2>
-            <img src="assets/Rosas light pink.png" alt="Ramo de flores rosas y blancas" width="300px"> 
-            <p><span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet, sint, nesciunt modi temporibus laborum aspernatur corporis est, numquam velit aliquid repudiandae? Illo laboriosam impedit blanditiis non pariatur quas autem tempora.</span><span>Tempore, officiis sapiente magni neque numquam impedit architecto eveniet earum temporibus molestias ullam sed odit, sunt quidem quod! Iusto ab ipsum nam quaerat quo ipsam debitis modi voluptates labore quia?</span><span>Magnam rerum, cum iure ex earum dicta odio perferendis soluta tempora deleniti voluptates vero obcaecati maxime id in voluptate omnis exercitationem est sit ea eos. Autem illum dolores rerum ex.</span></p>
-            </center>
-        </section>
-        <hr>
-        <hr>
-         <h1>¡Nuestras mejores ofertas!</h1>
-         <hr>
-         <section>
-            <center>
-              <table>
-                <tr>
-                    <h2>¡2X1 En Flores Monogámicas!</h2>
-                    <td>
-                        <img src="assets/Ramo Granada.png" alt="Ramo con granadas" width="310px">
-                    </td>
-                    <td>
-                        <img src="assets/Ramo Pasión.png" alt="Ramo de flores rojas" width="300px">
-                    </td>
-                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptas quod facilis reprehenderit repellat, labore eveniet libero officia et voluptatem iusto repellendus magni earum modi ipsam quidem! Necessitatibus dicta numquam quae. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor libero doloremque incidunt temporibus explicabo reiciendis culpa, eos unde nam ullam nisi earum vitae, nulla fugiat delectus ut ad labore provident!</p>
-                </tr>
-             </table>
-            </center>
-         </section>
-         <hr>
-         <section>
-            <center>
-                <table>
-                    <tr>
-                        <h2>¡Lleva 3 y el 4to a 30% de descuento!</h2>
-                        <td>
-                            <img src="assets/Ramo violeta, verde y beige.png" alt="flores beige" width="300px">
-                        </td>
-                        <td>
-                            <img src="assets/Captura de pantalla 2026-06-09 144855.png" alt="flores violetas" width="330px">
-                        </td>
-                        <p><span>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptate esse doloribus corrupti exercitationem similique rerum fuga, error dicta sed, aut repellendus magnam cum ab fugit dolorem laborum voluptatem vero molestiae!</span><span>Similique mollitia accusamus nobis quia inventore. Totam mollitia molestias dignissimos ad architecto, eligendi sit eaque magnam minima ullam nobis corrupti, voluptatum assumenda incidunt ex perspiciatis ut! Dolorum at atque pariatur!</span><span>Beatae reiciendis, cumque vero natus in perspiciatis incidunt. Ea, quam ad dolorum, at non tempora aliquam dignissimos odio optio consequuntur laborum a? Ducimus error a aspernatur fugiat qui soluta tempore?</span><span>Corrupti numquam itaque ut assumenda est eum cum, repellendus suscipit laboriosam fugit ipsum et dicta aliquam consectetur. Doloremque ducimus mollitia, sit rerum a minima, quod, sequi placeat explicabo expedita maiores?</span></p>
-                    </tr>
-                </table>
-            </center>
-         </section>
-         <section>
-            <center>
-                <table>
-                    <tr>
-                        ¡45% En Flores Invernales!
-                    </tr>
-                </table>
-            </center>
-         </section>
     </main>
-    <footer>
-        <hr>
-        <table>
-            <tr>
-                <td style="width: 10vw;">
-                    <p>+5493516456879</p>
-                </td>
-                <td style="width: 80vw;">
-                    <p>©Capitulo - 2026 Todos los derechos reservados</p>
-                </td>
-                <td style="width: 10vw;">
-                    <a href="https://www.instagram.com/capitulo.estudiofloral/"><!--
-                        tags: [logo, app, application, images, photos, videos, post, stories, online, community]
-                        category: Brand
-                        version: "1.9"
-                        unicode: "ec20"
-                        -->
-                        <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="32"
-                        height="32"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="#af52de"
-                        stroke-width="1"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        >
-                        <path d="M4 4m0 4a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z" />
-                        <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
-                        <path d="M16.5 7.5l0 .01" />
-                        </svg>
-                        instagram</a>
-                </td>
-            </tr>
-        </table>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <strong>Capítulo</strong>
+                <p>Estudio Floral</p>
+            </div>
+            <a href="https://www.instagram.com/capitulo.estudiofloral/" target="_blank" rel="noreferrer">Instagram</a>
+            <p>© Capítulo Estudio Floral</p>
+        </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
