@@ -37,7 +37,8 @@
                     </div>
                 </div>
 
-                <form class="contact-form reveal" action="#" method="post">
+                <form class="contact-form reveal" action="https://formspree.io/f/xjgqelyz" method="POST">
+                    <input type="hidden" name="_subject" value="Nueva consulta desde Capitulo Estudio Floral">
                     <div class="field">
                         <label for="name">Nombre</label>
                         <input type="text" name="name" id="name" placeholder="Tu nombre" required>
@@ -45,6 +46,25 @@
                     <div class="field">
                         <label for="email">Correo</label>
                         <input type="email" name="email" id="email" placeholder="tu@email.com" required>
+                    </div>
+                    <div class="field">
+                        <label for="bouquet">Ramo o propuesta</label>
+                        <select name="bouquet" id="bouquet" required>
+                            <option value="">Elegí una opción</option>
+                            <optgroup label="Colecciones principales">
+                                <option value="Flores Exóticas">Flores Exóticas</option>
+                                <option value="La Cena">La Cena</option>
+                                <option value="Silvestre">Silvestre</option>
+                                <option value="Amor de mañana">Amor de mañana</option>
+                                <option value="Amor sereno">Amor sereno</option>
+                                <option value="Ramo Invernal">Ramo Invernal</option>
+                            </optgroup>
+                            <optgroup label="Propuestas especiales">
+                                <option value="2x1 en flores monogámicas">2x1 en flores monogámicas</option>
+                                <option value="Lleva 3 y el 4to a 30% de descuento">Lleva 3 y el 4to a 30% de descuento</option>
+                                <option value="45% en flores invernales">45% en flores invernales</option>
+                            </optgroup>
+                        </select>
                     </div>
                     <div class="field">
                         <label for="date">Fecha</label>

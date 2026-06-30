@@ -1,5 +1,6 @@
 const header = document.querySelector("[data-header]");
 const revealItems = document.querySelectorAll(".reveal");
+const bouquetSelect = document.querySelector("#bouquet");
 
 const updateHeader = () => {
     if (!header) return;
@@ -22,4 +23,13 @@ if ("IntersectionObserver" in window) {
     revealItems.forEach((item) => observer.observe(item));
 } else {
     revealItems.forEach((item) => item.classList.add("visible"));
+}
+
+if (bouquetSelect) {
+    const params = new URLSearchParams(window.location.search);
+    const selectedBouquet = params.get("bouquet");
+
+    if (selectedBouquet) {
+        bouquetSelect.value = selectedBouquet;
+    }
 }
